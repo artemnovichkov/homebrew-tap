@@ -1,8 +1,8 @@
 class Hinge < Formula
   desc "Control the hinge angle of a foldable iPhone Simulator"
   homepage "https://github.com/artemnovichkov/hinge"
-  url "https://github.com/artemnovichkov/hinge/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "042b7e67a55ff15e355f96f86dad833dda1fe6b164404d36c2429ef91e004a5b"
+  url "https://github.com/artemnovichkov/hinge/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "c7feee765ae10ab95a2785c92b5e56cafd652824d9e64d7b6cf517459ab70640"
   license "MIT"
 
   depends_on :macos
